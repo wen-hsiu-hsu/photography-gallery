@@ -23,7 +23,8 @@ export default defineNuxtConfig({
         url: "https://photography.hsiu.soy",
         name: "許文修 Hsu Wen Hsiu",
         description: "Landscape and portrait photography from Taiwan and beyond—natural light, candid moments, and stories told in frames。",
-        defaultLocale: "zh-Hant",
+        // 頁面內容是英文；影響 <html lang> 與 og:locale
+        defaultLocale: "en",
     },
     ogImage: {
         fonts: ["Noto+Serif+TC:400", "Noto+Serif+TC:700", "Work+Serif+TC:ital:400"],
